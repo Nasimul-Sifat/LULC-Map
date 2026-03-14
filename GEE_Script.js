@@ -1,8 +1,12 @@
+// add your region of interest first. In this case I just upload Netrokona .shp file as asset in my GEE. Upload .shp files in 
+// GEE make sure your .shp file must in WGS1984 coordinate system.
+
 Map.addLayer(roi, {}, "Netrokona")
 Map.centerObject(roi, 9)
 
 var lulc= ee.ImageCollection("GOOGLE/DYNAMICWORLD/V1")
             .filterDate('2025-01-01','2025-12-31');
+print(lulc.size());
 
 var image = ee.Image(lulc.mosaic()).clip(roi);
 print(image)
@@ -25,7 +29,7 @@ Map.addLayer(cliped_lulc, VisParam, "LULC_2025")
 Export.image.toDrive({
   image: cliped_lulc,
   description: "LULC_2025",
-  crs: 'EPSG: 4326',
+  crs: 'EPSG: 4326', // add your suitable coordinate system
   scale: 10,
   region: roi,
   maxPixels: 1e13
