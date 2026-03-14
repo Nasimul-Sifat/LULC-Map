@@ -12,26 +12,26 @@ Methodology
 1. Data Acquisition (Google Earth Engine)
 The Dynamic World V1 dataset provides near real-time land use land cover classification with probability layers for each land cover type. The following 9 probability bands were extracted for Netrokona District:
 
-Band Name		Description								Min	Max	Unit
-water			Estimated probability of complete coverage by water			0	1	meters
-trees			Estimated probability of complete coverage by trees			0	1	meters
-grass			Estimated probability of complete coverage by grass			0	1	meters
-flooded_vegetation	Estimated probability of complete coverage by flooded vegetation	0	1	meters
-crops			Estimated probability of complete coverage by crops			0	1	meters
-shrub_and_scrub		Estimated probability of complete coverage by shrub and scrub		0	1	meters
-built			Estimated probability of complete coverage by built			0	1	meters
-bare			Estimated probability of complete coverage by bare			0	1	meters
-snow_and_ice		Estimated probability of complete coverage by snow and ice		0	1	meters
+Band Name		          Description								                                          Min	    Max	    Unit
+water			            Estimated probability of complete coverage by water		              	0      	1	      meters
+trees			            Estimated probability of complete coverage by trees		               	0      	1	      meters
+grass		            	Estimated probability of complete coverage by grass		              	0	      1	      meters
+flooded_vegetation	  Estimated probability of complete coverage by flooded vegetation    	0	      1	      meters
+crops			            Estimated probability of complete coverage by crops		            	  0	      1	      meters
+shrub_and_scrub	    	Estimated probability of complete coverage by shrub and scrub		      0	      1	      meters
+built		            	Estimated probability of complete coverage by built		              	0	      1	      meters
+bare			            Estimated probability of complete coverage by bare		              	0	      1	      meters
+snow_and_ice	      	Estimated probability of complete coverage by snow and ice	        	0     	1      	meters
 
 2. Reclassification (ArcMap)
 The original 9 probability bands were reclassified into 5 major land cover classes based on the following grouping scheme:
 
-Original Classes			Reclassified Group		Class Code
-water, snow_and_ice			Water				1
-trees, grass, flooded_vegetation	Vegetation			2
-crops, shrub_and_scrub			Agriculture Land		3
-bare					Bare Land			4
-built					Built-up Area			5	
+Original Classes		            	Reclassified Group		Class Code
+water, snow_and_ice			          Water				                1
+trees, grass, flooded_vegetation	Vegetation		            	2
+crops, shrub_and_scrub			      Agriculture Land	        	3
+bare					                    Bare Land		              	4
+built				                    	Built-up Area		          	5	
 
 3. Reclassification Process in ArcMap
 The following steps were performed in ArcMap to create the final LULC map:
@@ -43,12 +43,12 @@ Calculate area statistics for each land cover class
 Generate final map layout with legend, scale bar, and north arrow
 
 Final Land Cover Classes
-Class Name		Description								Original Classes Included
-Water			Water bodies including rivers, lakes, ponds, and wetlands		water, snow_and_ice
-Vegetation		Natural vegetation including forests and grasslands			trees, grass, flooded_vegetation
-Agriculture Land	Agricultural areas including croplands and shrublands			crops, shrub_and_scrub
-Bare Land		Exposed soil, fallow land, and barren areas				bare
-Built-up Area		Urban and rural settlements, infrastructure				built
+Class Name					Description																												Original Classes Included
+Water								Water bodies including rivers, lakes, ponds, and wetlands					water, snow_and_ice
+Vegetation					Natural vegetation including forests and grasslands								trees, grass, flooded_vegetation
+Agriculture Land		Agricultural areas including croplands and shrublands							crops, shrub_and_scrub
+Bare Land						Exposed soil, fallow land, and barren areas												bare
+Built-up Area				Urban and rural settlements, infrastructure												built
 
 Applications
 This LULC map can be used for:
